@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StairFails - The Ultimate Stair Fall Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>StairFails</h1>
+    <p class="tagline">A curated gallery of gravity's greatest hits</p>
+    <nav>
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="animated">Animated</button>
+      <button class="filter-btn" data-filter="real">Real</button>
+      <button class="filter-btn" data-filter="illustrated">Illustrated</button>
+    </nav>
+  </header>
+
+  <main class="gallery" id="gallery"></main>
+
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightbox-close">&times;</button>
+    <button class="lightbox-nav lightbox-prev" id="lightbox-prev">&lsaquo;</button>
+    <button class="lightbox-nav lightbox-next" id="lightbox-next">&rsaquo;</button>
+    <div class="lightbox-content">
+      <img id="lightbox-img" src="" alt="">
+      <p class="lightbox-caption" id="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <footer>
+    <p>No stairs were harmed in the making of this site. People, however&hellip;</p>
+  </footer>
+
+  <script src="gallery.js"></script>
+</body>
+</html>
